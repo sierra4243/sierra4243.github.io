@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女警变成奶牛_警局牧场奇幻故事_变形悬疑短篇</title>
+<meta name="description" content="女警变成奶牛：讲述女警在警局牧场奇异事件中的变身经历，含故事章节、角色设定、读者点评与常见问题，一篇完整变形悬疑短篇。">
+<link rel="canonical" href="https://example.com/nvjing-biancheng-nainiu/">
+<meta property="og:title" content="女警变成奶牛_警局牧场奇幻故事_变形悬疑短篇">
+<meta property="og:description" content="女警变成奶牛：一段警局牧场中的奇异变形经历，含故事章节、角色设定与读者点评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#155a72;
+  --brand-light:#dff1f6;
+  --accent:#e0743b;
+  --accent-soft:#fbe6d8;
+  --ink:#1c2b33;
+  --ink-soft:#4a616b;
+  --line:#d3e0e6;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,90,114,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1120px,92vw);margin:0 auto;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.mark{
+  display:inline-flex;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;align-items:center;justify-content:center;font-size:1rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.25rem;width:44px;height:40px;border-radius:10px;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f4f66 0%,#1f6f8b 48%,#2d8ba5 100%);
+  color:#eaf6fa;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 20%,rgba(224,116,59,.35),transparent 45%),
+    radial-gradient(circle at 10% 85%,rgba(255,255,255,.16),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3.4rem 0 3.6rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.7rem);
+  line-height:1.35;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero p.lead{font-size:1.02rem;color:#d5edf5;margin:0 0 1.4rem;max-width:44ch;}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9602a;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  background:rgba(9,44,58,.85);color:#cfeaf2;font-size:.8rem;padding:.5rem .85rem;
+}
+
+/* 通用 section */
+section{padding:3.2rem 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{margin-bottom:1.8rem;max-width:70ch;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:800;text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.4;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* 概览卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(21,90,114,.16);border-color:var(--brand);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .num{
+  font-size:1.6rem;font-weight:900;color:var(--accent);
+  display:inline-block;line-height:1;margin-bottom:.4rem;
+}
+.card-media{border-radius:10px;overflow:hidden;margin-bottom:.8rem;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+
+/* 章节列表 */
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:.22s;
+}
+.chapter:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.chapter h3{font-size:1rem;margin:.1rem 0 .45rem;color:var(--ink);}
+.chapter .meta{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px;}
+.chapter p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  padding:.45rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;width:min(230px,60vw);color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.15);}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;display:none;}
+.empty-tip.show{display:block;}
+
+/* 角色卡 */
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.role{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;transition:.22s;
+}
+.role:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+.role img{width:100%;aspect-ratio:1/1;object-fit:cover;}
+.role-body{padding:.9rem 1rem;}
+.role-body h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-dark);}
+.role-body p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--brand-light);}
+.timeline li{position:relative;padding:0 0 1.2rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.25rem;top:.45rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.5px;}
+.timeline p{margin:.15rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+
+/* 点评 */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.review-head{display:flex;align-items:center;gap:.7rem;}
+.avatar{
+  width:42px;height:42px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:flex;align-items:center;justify-content:center;font-weight:800;
+}
+.review-head strong{font-size:.95rem;}
+.review-head .stars{color:var(--accent);font-size:.85rem;display:block;}
+.review p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.review-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:auto;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a8461a;font-weight:700;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .4rem;
+  transition:.2s;
+}
+details.faq[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.97rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);}
+details.faq[open] summary::after{content:"−";}
+details.faq .faq-body{padding:0 1rem .95rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* 订阅/投稿 */
+.subscribe{
+  background:linear-gradient(135deg,#155a72,#1f6f8b);
+  border-radius:18px;color:#eaf6fa;padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin:0 0 .5rem;font-size:1.5rem;}
+.subscribe p{margin:0 0 1rem;color:#cfe9f2;font-size:.95rem;}
+.subscribe .btn-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+
+/* 页脚 */
+.site-footer{background:#123341;color:#a9c7d2;padding:2.4rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#a9c7d2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* 浮层 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123341;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(21,90,114,.35);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.modal{
+  position:fixed;inset:0;background:rgba(9,32,42,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal-box p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:var(--brand-light);
+  color:var(--brand-dark);width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;
+}
+.modal-box form{display:flex;flex-direction:column;gap:.7rem;margin-top:.8rem;}
+.modal-box input,.modal-box textarea{
+  padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;
+  color:var(--ink);
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.15);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 2.8rem;}
+  .roles{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{padding:.6rem .5rem;}
+  .chapters,.grid-2,.grid-3,.roles{grid-template-columns:1fr;}
+  .roles{grid-template-columns:repeat(2,1fr);}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .subscribe{padding:1.4rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"女警变成奶牛",
+  "url":"https://example.com/nvjing-biancheng-nainiu/",
+  "description":"女警变成奶牛：一段警局牧场中的奇异变形经历，含故事章节、角色设定与读者点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"女警变成奶牛·警局牧场档案",
+    "url":"https://example.com/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="女警变成奶牛 首页">
+      <span class="mark" aria-hidden="true">奶</span>
+      女警变成奶牛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="站内导航">
+      <ul>
+        <li><a href="#story">故事概览</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#roles">人物设定</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#reviews">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1 id="heroTitle">女警变成奶牛：警局牧场里的奇异变形事件全记录</h1>
+        <p class="lead">一名在城郊警务站值勤的女警，在一次暴雨夜的农场出警后出现异常变化。本篇围绕“女警变成奶牛”这一核心事件，梳理变形发生的现场细节、身体与记忆变化、警方内部调查记录与后续处置方案。</p>
+        <div class="hero-tags">
+          <span>变形悬疑</span>
+          <span>警局牧场档案</span>
+          <span>短篇故事</span>
+          <span>角色设定</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <a class="btn btn-ghost" href="#reviews">读者点评</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=70" alt="女警变成奶牛故事中的城郊牧场与牛群剪影，暴雨来临前的傍晚">
+        <figcaption>城郊牧场：女警变成奶牛事件的发生地，暴雨夜后成为调查重点区域。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Story Overview</span>
+        <h2 id="storyTitle">事件概览：一场暴雨夜后的身份错位</h2>
+        <p>故事以第三人称纪实口吻展开。女警林芃在城郊第七警务站值勤，负责农场片区的夜间巡逻。真实的关键转折，发生在一次看似普通的出警中。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>出警诱因</h3>
+          <p>暴雨当晚，七号牧场报案称牛舍出现异常鸣叫。林芃独自驾车前往核查，在牛舍电闸附近触到一段裸露线缆，随后失去约四十分钟的记忆。此后她身上开始出现无法用常规医学解释的体征变化。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>变形过程</h3>
+          <p>女警变成奶牛并非瞬间完成。最初是听觉范围拓宽、对草料气味异常敏感，接着出现体重与骨骼结构的缓慢改变。全过程被她自己用执法记录仪断断续续拍下，成为后续调查的核心证据。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>调查结论</h3>
+          <p>警务站内部调查组给出三份互不矛盾的备忘：一是现场电路老化，二是牧场存在长期未被登记的实验性饲喂记录，三是当事人的认知与身体同步转变。三者共同构成了“女警变成奶牛”事件的完整链条。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Chapters</span>
+        <h2 id="chaptersTitle">章节速览：五个阶段的变形纪事</h2>
+        <p>全篇共五章，可按标签筛选主题，也可通过关键词搜索定位具体段落。每章均围绕女警变成奶牛的推进节点展开，信息密度依次提高。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="police">警务调查</button>
+        <button class="chip" data-filter="body">身体变化</button>
+        <button class="chip" data-filter="farm">牧场现场</button>
+        <button class="chip" data-filter="memory">记忆线索</button>
+        <div class="search-box">
+          <label for="chapterSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索章节</label>
+          <input id="chapterSearch" type="search" placeholder="搜索章节关键词，如“电闸”">
+        </div>
+      </div>
+
+      <div class="chapters" id="chapterList">
+        <article class="chapter" data-tags="police farm">
+          <span class="meta">第一章 · 出警记录</span>
+          <h3>暴雨夜的七号牧场</h3>
+          <p>女警林芃接到牧场报案，独自驱车穿过积水路段。牛舍的应急灯在雨幕里一闪一灭，她在电闸箱前停留了片刻，执法记录仪只录下了电流声与一阵低沉的牛鸣。这一夜被她后来称为“分界线”。</p>
+        </article>
+        <article class="chapter" data-tags="body memory">
+          <span class="meta">第二章 · 体征异常</span>
+          <h3>听觉、气味与体重的偏移</h3>
+          <p>回到警务站后，女警发现自己能听见三条街外的车流声，对青草味产生强烈反应。三天内体重上升，脚步变沉。体检报告显示多项指标异常，但所有医生都回避了“身份”这个说法。</p>
+        </article>
+        <article class="chapter" data-tags="farm memory">
+          <span class="meta">第三章 · 记忆回放</span>
+          <h3>断档的四十分钟</h3>
+          <p>记录仪里缺失的四十分钟，成了女警变成奶牛事件的关键空白。她请技术组做帧级复原，在噪点中看到一个模糊的人影把饲喂桶放在牛舍角落。那个桶，后来在牧场仓库被找到。</p>
+        </article>
+        <article class="chapter" data-tags="police body">
+          <span class="meta">第四章 · 内部调查</span>
+          <h3>三份互不冲突的备忘</h3>
+          <p>警务站组建了三人调查组。电路老化、实验性饲喂、认知同步，三条线索被并排放在会议室白板上。调查组没有下结论，只把女警的案子标记为“需持续观察的异常事件”。</p>
+        </article>
+        <article class="chapter" data-tags="farm body">
+          <span class="meta">第五章 · 牧场黄昏</span>
+          <h3>她选择留在牛舍旁边</h3>
+          <p>最终章里，女警在牧场旧平房住下，白天参与巡场，夜里记录自己的变化。女警变成奶牛的结局没有戏剧化的反转，只有一份写满日期的观察笔记，和一位同事每周三送来的补给。</p>
+        </article>
+        <article class="chapter" data-tags="police memory">
+          <span class="meta">附录 · 档案摘录</span>
+          <h3>值班日志与交接班记录</h3>
+          <p>附录收录了当月交接班记录、牧场用电检修单与三张现场照片说明。它们是理解女警变成奶牛事件的时间坐标，也解释了为何调查组坚持保留原始记录不做删改。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的章节，请尝试其他关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Characters</span>
+        <h2 id="rolesTitle">人物设定：四张关键面孔</h2>
+        <p>人物关系不复杂，但每个人掌握的信息不同。正是这些信息差，让女警变成奶牛的故事保持了持续的张力。</p>
+      </div>
+      <div class="roles">
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=500&q=70" alt="女警林芃的制服与警徽细节，故事主角女警变成奶牛事件的当事人">
+          <div class="role-body">
+            <h3>林芃 · 当事人</h3>
+            <p>城郊第七警务站民警，五年夜班经验。性格克制，习惯把异常情况写进值班日志。她是女警变成奶牛事件的唯一亲历者与记录者。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=500&q=70" alt="调查组负责人老周翻阅档案的照片，对应女警变成奶牛事件内部调查线索">
+          <div class="role-body">
+            <h3>老周 · 调查组</h3>
+            <p>警务站内勤，二十年间处理过大量农场纠纷。他坚持用检修单和用电记录说话，是让女警变成奶牛事件保持理性的那个人。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=500&q=70" alt="七号牧场牛舍外景，女警变成奶牛故事中的关键现场">
+          <div class="role-body">
+            <h3>七号牧场 · 现场</h3>
+            <p>紧邻城郊公路的老牧场，牛舍电闸年久失修。仓库里那批未登记的饲喂桶，是整个事件最具体的物证。</p>
+          </div>
+        </article>
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=70" alt="记者苏棠做采访记录，追踪女警变成奶牛事件后续">
+          <div class="role-body">
+            <h3>苏棠 · 观察者</h3>
+            <p>地方媒体记者，最早接触到林芃的观察笔记。她选择不公开报道，而是把材料整理成一份可以长期保存的档案。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">事件时间线：从出警到长期观察</h2>
+        <p>时间线按月份排列，标注女警变成奶牛事件的主要节点，便于对照章节阅读。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-03-11">三月十一日 · 夜</time>
+          <p>暴雨夜接报，七号牧场牛舍异常鸣叫。女警林芃独自出警，执法记录仪出现四十分钟断档。</p>
+        </li>
+        <li>
+          <time datetime="2026-03-14">三月十四日</time>
+          <p>听觉与嗅觉出现明显偏移，体重上升三公斤。首次体检未见外伤，医生建议留观。</p>
+        </li>
+        <li>
+          <time datetime="2026-03-22">三月二十二日</time>
+          <p>技术组完成记录仪帧级复原，在噪点中发现饲喂桶轮廓。牧场仓库随即展开清点。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-02">四月二日</time>
+          <p>内部调查组成立，形成电路老化、实验性饲喂、认知同步三份备忘，事件被标记为持续观察。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-19">四月十九日</time>
+          <p>林芃搬入牧场旧平房，开始逐日记录身体与记忆变化。观察笔记第一册完成。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-30">六月三十日</time>
+          <p>第三册笔记完成，同事开始每周三固定送补给。女警变成奶牛事件自此进入长期观察阶段。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2 id="reviewsTitle">读者点评：关于变形、克制与记录</h2>
+        <p>以下是读者对女警变成奶牛全文的点评摘录，可点赞或收藏，状态会即时反馈。</p>
+      </div>
+      <div class="grid-2" id="reviewList">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <strong>陈默</strong>
+              <span class="stars" aria-label="评分 5 星">★★★★★</span>
+            </div>
+          </div>
+          <p>最打动我的是它没有把“女警变成奶牛”写成猎奇桥段，而是把它当成一次需要被记录的异常。值班日志、检修单、帧级复原，这些细节让故事稳稳落地。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-likes="36">👍 赞 <span class="like-count">36</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://example.com/nvjing-biancheng-nainiu/#reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div>
+              <strong>许知微</strong>
+              <span class="stars" aria-label="评分 4 星">★★★★☆</span>
+            </div>
+          </div>
+          <p>第五章的克制很难得。女警选择留在牛舍旁边，这个结局看起来平静，其实比任何反转都更接近“变形”真正要说的东西——身份的慢慢移位。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-likes="21">👍 赞 <span class="like-count">21</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://example.com/nvjing-biancheng-nainiu/#reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">罗</div>
+            <div>
+              <strong>罗允</strong>
+              <span class="stars" aria-label="评分 5 星">★★★★★</span>
+            </div>
+          </div>
+          <p>很喜欢“三份互不冲突的备忘”这个设定。它让调查组保持了专业感，也让读者有足够空间自己拼出女警变成奶牛的真相，不需要作者硬塞解释。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-likes="48">👍 赞 <span class="like-count">48</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://example.com/nvjing-biancheng-nainiu/#reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">白</div>
+            <div>
+              <strong>白榆</strong>
+              <span class="stars" aria-label="评分 4 星">★★★★☆</span>
+            </div>
+          </div>
+          <p>时间线做得清楚，读的时候能随手对照章节。牧场现场那部分的描写让我印象很深，电闸、应急灯、雨幕，都是很具体的画面，不飘。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-likes="15">👍 赞 <span class="like-count">15</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://example.com/nvjing-biancheng-nainiu/#reviews">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于这个故事的几点说明</h2>
+        <p>以下问题来自读者讨论区整理，聚焦内容设定与阅读方式。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>“女警变成奶牛”是一部连载还是完整短篇？</summary>
+          <div class="faq-body">本篇为完整短篇，正文五章外加一份档案附录，全部内容均在页面内呈现。档案附录以时间为轴，可以独立阅读，也适合作为回看正文时的对照。</div>
+        </details>
+        <details class="faq">
+          <summary>故事里的变形是瞬间完成的吗？</summary>
+          <div class="faq-body">不是。女警变成奶牛的设定刻意避开了瞬间切换，而是分成听觉与嗅觉偏移、体重与骨骼变化、记忆同步三个阶段缓慢推进。这种节奏让当事人的记录行为显得必要，也让调查组的判断有了过程。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么调查组没有给出唯一结论？</summary>
+          <div class="faq-body">因为三条线索——电路老化、未登记饲喂、认知同步——彼此并不冲突，也无法互相替代。保留三份备忘，既符合警务单位的严谨习惯，也为读者留出了自行判断的空间。</div>
+        </details>
+        <details class="faq">
+          <summary>页面中的章节筛选与搜索如何使用？</summary>
+          <div class="faq-body">点击“警务调查”“身体变化”“牧场现场”“记忆线索”标签即可筛选章节卡片；在搜索框输入“电闸”“饲喂桶”“记录仪”等关键词，会按标题与正文即时过滤，未命中时给出提示。</div>
+        </details>
+        <details class="faq">
+          <summary>可以投稿续写或提供线索吗？</summary>
+          <div class="faq-body">可以。页面底部的投稿入口会打开表单，填写标题与简短说明后即可提交。若更新了林芃的观察笔记或牧场现场资料，欢迎通过该入口补充。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">订阅观察笔记更新</h2>
+          <p>每册观察笔记完成后会推送一次摘要，含女警变成奶牛事件的时间线更新与现场照片说明。不打扰，可随时取消。</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="subscribeBtn">立即订阅</button>
+            <button class="btn btn-ghost" id="submitBtn" style="background:rgba(255,255,255,.16);">投稿线索</button>
+          </div>
+        </div>
+        <div>
+          <p style="margin:0;">当前观察期：第三册完成<br>下一册预计：冬季季度末<br>整理方：地方档案协作组</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>女警变成奶牛 · 档案</h3>
+        <p>围绕城郊第七警务站与七号牧场的异常事件整理页面，收录章节正文、人物设定、事件时间线与读者点评，供阅读与对照使用。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">故事概览</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#roles">人物设定</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#reviews">读者点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 女警变成奶牛 · 警局牧场档案 内容整理</span>
+      <span>关键词：女警变成奶牛 · 警局牧场 · 变形悬疑故事</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="subscribeModal" role="dialog" aria-modal="true" aria-labelledby="subscribeModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close="subscribeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="subscribeModalTitle">订阅观察笔记更新</h3>
+    <p>填写邮箱即可订阅，每册笔记完成后推送一次摘要。</p>
+    <form id="subscribeForm">
+      <input type="email" id="subscribeEmail" placeholder="请输入常用邮箱" required>
+      <button class="btn btn-primary" type="submit">确认订阅</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" data-close="submitModal" aria-label="关闭弹窗">×</button>
+    <h3 id="submitModalTitle">投稿线索</h3>
+    <p>请填写标题与简短说明。与女警变成奶牛事件相关的牧场记录、观察笔记均可提交。</p>
+    <form id="submitForm">
+      <input type="text" id="submitTitle" placeholder="标题，例如：七号牧场夜间用电记录" required>
+      <textarea id="submitBody" rows="4" placeholder="补充说明（不少于十个字）" required></textarea>
+      <button class="btn btn-primary" type="submit">提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 章节筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('chapterSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(c){
+      var tags = c.getAttribute('data-tags') || '';
+      var text = c.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var num = base;
+      if(liked){
+        btn.firstChild.nodeValue = '❤ 已赞 ';
+        num = base + 1;
+      } else {
+        btn.firstChild.nodeValue = '👍 赞 ';
+      }
+      countEl.textContent = num;
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('show'); }
+  }
+  document.getElementById('subscribeBtn').addEventListener('click', function(){ openModal('subscribeModal'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ m.classList.remove('show'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subscribeEmail').value.trim();
+    if(!email){ return; }
+    closeModal('subscribeModal');
+    this.reset();
+    showToast('订阅成功，将向 ' + email + ' 推送更新');
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var body = document.getElementById('submitBody').value.trim();
+    if(body.length < 10){ showToast('说明内容至少十个字'); return; }
+    closeModal('submitModal');
+    this.reset();
+    showToast('线索已提交，感谢补充');
+  });
+})();
+</script>
+</body>
+</html>
